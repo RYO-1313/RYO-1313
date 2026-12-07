@@ -8,8 +8,8 @@ I'm Youssef, a student in IT and management who is also teaching myself cybersec
 
 ## 🎯 Focus
 
-- 🐞 Malware analysis
-- 📋 Yara Rules 
+- 🏫 Tryhackme
+- 🕵️ Email investigation
 
 ---
 
