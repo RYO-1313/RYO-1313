@@ -25,7 +25,6 @@ I work from header to payload, document each red flag and justify the verdict. M
 
 ## 🎣 Your turn: spot the phish
 
-> **Reconstructed from the facts of my case, not the original wording.**
 >
 > **From:** "Chronopost" `[sender redacted]`
 > **Message:** Your parcel is waiting. Pay a €0.99 fee within 14 hours.
@@ -73,15 +72,32 @@ _The first automated update will appear here._
 
 ## 🧰 Toolkit
 
-**SIEM / EDR:** Splunk, Wazuh · **Case management:** TheHive · **Simulation:** Kali Linux · **Malware analysis:** FlareVM · **Also:** Linux, Windows, networking, Python, Docker
+| What I do | Tools | Evidence |
+|---|---|---|
+| Email header and reputation analysis | MXToolbox, VirusTotal, AbuseIPDB, Whois | [Phishing investigations](https://github.com/RYO-1313/Phishing-Investigation) |
+| Windows log investigation and attack simulation | Event Viewer, Sysmon, Kali Linux, FlareVM | [Event Viewer investigations](https://github.com/RYO-1313/Event-viewr-investigations) |
+| Writing malware detection rules | YARA, FlareVM | [YARA rules](https://github.com/RYO-1313/Yara_rules) |
+
+**Also familiar with (practice, not yet written up):**
+- **Malware triage:** DIE, PEStudio, FLOSS, Hybrid Analysis
+- **SIEM:** Splunk basics (interface and simple queries, in TryHackMe rooms)
+- **Offensive basics:** Nmap, Hydra, CTFs
+- **Systems:** Linux (daily driver), Windows, Bash and PowerShell basics
+- **Networking:** OSI model and common protocols
+
+---
 
 ## 📚 In progress
 
-- TryHackMe SOC Level 2 path
-- Splunk Education SOC Analyst course
-- MITRE ATT&CK and NIST SP 800-61 basics
-- Detection rule tuning in my lab
-- YARA fundamentals
+| Learning | Progress (December 2026) |
+|---|---|
+| TryHackMe SOC Level 1 | 37% |
+| TryHackMe Cyber Security 101 | 24% |
+| TryHackMe SOC Level 2 | 6% |
+| MITRE ATT&CK | Learning the basics |
+| Computerized management diploma | 6 months remaining |
+
+✅ **Completed:** TryHackMe Pre Security
 
 <p><a href="https://tryhackme.com/p/RYO1313"><img src="assets/tryhackme.png" alt="My TryHackMe profile"></a></p>
 
