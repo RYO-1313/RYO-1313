@@ -67,11 +67,11 @@ I work from header to payload, document each red flag and justify the verdict. M
 <!-- ACTIVITY:START -->
 | Date | Case file | Entry |
 |---|---|---|
+| 2026-12-18 | Event-viewr-investigations | [orgnizing the repo](https://github.com/RYO-1313/Event-viewr-investigations/commit/e5616fbd064b8f5c1a2ebb0ad9fb9cebac7c18d4) |
+| 2026-12-18 | Event-viewr-investigations | [restructure and add a new case "ssh+schtask"](https://github.com/RYO-1313/Event-viewr-investigations/commit/63896dfe3c9c23c4d150fe38131d16f479045f71) |
 | 2026-12-12 | Yara_rules | [wannacry update](https://github.com/RYO-1313/Yara_rules/commit/2e69e379c8901f41d1e2097b149ff5e994ec9696) |
 | 2026-12-12 | Yara_rules | [wannacry](https://github.com/RYO-1313/Yara_rules/commit/e1c8dfbab074704cc7e178240a327e86db391b84) |
 | 2026-12-12 | Yara_rules | [add wannacry rule and assets](https://github.com/RYO-1313/Yara_rules/commit/fa2e3994c769f6235a74f3222d46b3f8c306a70d) |
-| 2026-12-12 | Event-viewr-investigations | [Update readme.md](https://github.com/RYO-1313/Event-viewr-investigations/commit/39026ebedf11bd1a8a0668d19da6b546ba58120c) |
-| 2026-12-12 | Event-viewr-investigations | [Initial commit](https://github.com/RYO-1313/Event-viewr-investigations/commit/c81c49d1039e6677bf8d43b31224edc931f04460) |
 <!-- ACTIVITY:END -->
 
 ---
