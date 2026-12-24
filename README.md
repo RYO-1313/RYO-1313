@@ -67,11 +67,11 @@ I work from header to payload, document each red flag and justify the verdict. M
 <!-- ACTIVITY:START -->
 | Date | Case file | Entry |
 |---|---|---|
+| 2026-12-24 | Phishing-Investigation | [Add BEC   Malware atatched   quishing cases](https://github.com/RYO-1313/Phishing-Investigation/commit/b7f826e560b91b272510b542318f78c5cdd4622c) |
 | 2026-12-22 | Event-viewr-investigations | [change narrative style](https://github.com/RYO-1313/Event-viewr-investigations/commit/66b34a8c1363289aaac29cd6d2a85dc13c499f0f) |
 | 2026-12-18 | Event-viewr-investigations | [orgnizing the repo](https://github.com/RYO-1313/Event-viewr-investigations/commit/e5616fbd064b8f5c1a2ebb0ad9fb9cebac7c18d4) |
 | 2026-12-18 | Event-viewr-investigations | [restructure and add a new case "ssh+schtask"](https://github.com/RYO-1313/Event-viewr-investigations/commit/63896dfe3c9c23c4d150fe38131d16f479045f71) |
 | 2026-12-12 | Yara_rules | [wannacry update](https://github.com/RYO-1313/Yara_rules/commit/2e69e379c8901f41d1e2097b149ff5e994ec9696) |
-| 2026-12-12 | Yara_rules | [wannacry](https://github.com/RYO-1313/Yara_rules/commit/e1c8dfbab074704cc7e178240a327e86db391b84) |
 <!-- ACTIVITY:END -->
 
 ---
